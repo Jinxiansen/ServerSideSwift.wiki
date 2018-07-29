@@ -1,10 +1,7 @@
 
 ## API Instructions
 
-Here are some basic APIs and instructions. For more information, please [download](https://github.com/Jinxiansen/SwiftServerSide-Vapor) and view the project source code.
-
-example: [http://api.jinxiansen.com/words/idiom?str=天道](http://api.jinxiansen.com/words/idiom?str=天道)
-
+以下是一些基本的 API 使用用例及说明，更多精彩内容，请 [下载](https://github.com/Jinxiansen/SwiftServerSide-Vapor) 本项目查看源码。
 
 [User Related / 用户相关](API.md/#用户)
 
@@ -961,4 +958,3 @@ example: [http://api.jinxiansen.com/words/idiom?str=天道](http://api.jinxianse
 如果有任何问题或建议，可以提一个 [Issue](https://github.com/Jinxiansen/SwiftServerSide-Vapor/issues)
 
 或联系我：[Jinxiansen](http://jinxiansen.com)
-
